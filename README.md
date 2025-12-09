@@ -58,7 +58,7 @@ Python, Requests, NewsAPI, Alpha Vantage API, SMTP, dotenv
 - Retrieves top 3 relevant news articles if a threshold is reached  
 - Sends email alert with stock summary and news  
 
-[Project Code →](./Stock-news-monitor)
+[Project Code →](./Stocks-news-monitor)
 
 ---
 
